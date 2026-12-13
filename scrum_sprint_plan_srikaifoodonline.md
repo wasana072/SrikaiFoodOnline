@@ -1,6 +1,6 @@
 # แผนการพัฒนาซอฟต์แวร์ตามแนวทาง Scrum (Sprint Plan)
 ## โครงการ: SrikaiFoodOnline
-
+[ทฤษฎี Scrum](https://wasana072.github.io/software-process-models/module4.html)
 ---
 
 ## 1. ภาพรวมการบริหารจัดการแบบ Scrum

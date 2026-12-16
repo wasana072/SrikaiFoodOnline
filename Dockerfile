@@ -9,5 +9,6 @@ RUN mvn clean package -DskipTests
 FROM eclipse-temurin:21-jre-alpine
 WORKDIR /app
 COPY --from=build /app/target/*.war app.war
-EXPOSE 8080
+#EXPOSE 8080
+EXPOSE 4000
 ENTRYPOINT ["java", "-Xmx300m", "-XX:+UseSerialGC", "-jar", "app.war"]

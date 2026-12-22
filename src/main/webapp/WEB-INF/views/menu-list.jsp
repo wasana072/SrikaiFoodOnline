@@ -25,6 +25,18 @@
             </tr>
         </thead>
         <tbody>
+            <c:if test="${not empty successMessage}">
+                <div style="background:#e8f5e9; color:#1b5e20; padding:0.75rem; border-radius:4px; margin-bottom:1rem;">
+                    ${successMessage}
+                </div>
+            </c:if>
+
+            <div style="margin-bottom: 1rem;">
+                <a href="${pageContext.request.contextPath}/menus/new"
+                style="background:#2563eb; color:#fff; padding:0.5rem 1rem; text-decoration:none; border-radius:4px;">
+                    + เพิ่มเมนูใหม่
+                </a>
+            </div>
             <c:forEach var="item" items="${menus}">
                 <tr>
                     <td>${item.id()}</td>
